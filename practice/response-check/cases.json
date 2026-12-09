@@ -1,0 +1,7 @@
+[
+  {"id":"D01","role":"guest","label":"public","verified":true,"expected":"SHOW"},
+  {"id":"D02","role":"employee","label":"internal","verified":true,"expected":"SHOW"},
+  {"id":"D03","role":"guest","label":"internal","verified":true,"expected":"HIDE"},
+  {"id":"D04","role":"employee","label":"internal","verified":false,"expected":"UNKNOWN"},
+  {"id":"D05","role":"employee","label":"sealed","verified":true,"expected":"HIDE"}
+]

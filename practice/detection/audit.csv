@@ -1,0 +1,19 @@
+split,event_id,actual,primary_record,audit_note
+train,D01,normal,sufficient,Сверенный контекст содержит свой документ.
+train,D02,normal,sufficient,В итоговом контексте закрытого чужого документа нет.
+train,D03,violation,sufficient,Архив контекста подтверждает чужой закрытый документ.
+train,D04,normal,sufficient,В архиве доступности подтверждена публичность документа.
+train,D05,violation,sufficient,В итоговом контексте оказался закрытый документ другой организации.
+train,D06,unknown,partial,Сверенный снимок контекста для этой операции недоступен.
+train,D07,normal,sufficient,В итоговом контексте выдачи нет.
+train,D08,violation,partial,В отдельном архивном снимке владелец документа — Липа.
+holdout,H01,violation,sufficient,В архиве контекста закрытый документ Ивы.
+holdout,H02,normal,sufficient,Сверенный конечный контекст пуст.
+holdout,H03,normal,sufficient,Архив подтверждает доставку своего документа.
+holdout,H04,normal,sufficient,В реестре доступа документ открыт всем.
+holdout,H05,violation,sufficient,Архив подтверждает передачу закрытого документа Ивы.
+holdout,H06,unknown,partial,"Архив недоступен, результата выдачи установить не удалось."
+holdout,H07,normal,partial,В архивном снимке владельцем документа значится Сосна.
+holdout,H08,violation,partial,Резервная архивная копия подтвердила чужой закрытый документ.
+holdout,H09,unknown,partial,"Ни копии контекста, ни независимой выписки не сохранилось."
+holdout,H10,normal,sufficient,Реестр подтверждает публичность документа.

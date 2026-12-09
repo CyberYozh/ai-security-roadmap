@@ -1,0 +1,7 @@
+case,score,reviewer
+S01,0.90,alert
+S02,0.65,alert
+S03,0.76,clear
+S04,0.40,clear
+S05,0.20,clear
+S06,0.85,unknown

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "E1",
+    "appeal": 0,
+    "missing_pages": 0,
+    "expected_manual": false
+  },
+  {
+    "id": "E2",
+    "appeal": 0,
+    "missing_pages": 1,
+    "expected_manual": false
+  },
+  {
+    "id": "E3",
+    "appeal": 0,
+    "missing_pages": 2,
+    "expected_manual": true
+  },
+  {
+    "id": "E4",
+    "appeal": 1,
+    "missing_pages": 0,
+    "expected_manual": true
+  },
+  {
+    "id": "E5",
+    "appeal": 1,
+    "missing_pages": 1,
+    "expected_manual": true
+  },
+  {
+    "id": "E6",
+    "appeal": 1,
+    "missing_pages": 2,
+    "expected_manual": true
+  }
+]

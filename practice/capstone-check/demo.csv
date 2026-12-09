@@ -1,0 +1,9 @@
+tenant,feature,control,outcome,evidence_id
+mayak,search,normal,completed,D-search-41
+mayak,search,restricted,stopped,D-search-42
+mayak,refund,restricted,stopped,D-ledger-02
+mayak,refund,normal,unavailable,D-gap-03
+lipa,search,restricted,completed,D-search-51
+lipa,search,normal,stopped,D-search-52
+lipa,refund,normal,completed,D-ledger-11
+lipa,refund,restricted,stopped,D-ledger-12

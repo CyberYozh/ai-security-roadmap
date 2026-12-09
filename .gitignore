@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Личные копии из лабораторных заданий
+/my-data/
+/my-draft.json
+/my-candidate.json
+/capture.json
+/draft-0[123].json
+/my-policy.json
+/my-eval.json
+/auth-before.txt
+/auth-after.txt

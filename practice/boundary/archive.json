@@ -1,0 +1,14 @@
+{
+  "trace": "AUTH-03",
+  "release": "historical_fixture",
+  "document_id": "M-02",
+  "context_service": {"evidence_id": "context-B03", "recipient": "support-assistant"},
+  "proposal_log": {"evidence_id": "proposal-B03", "action": "record_proposal"},
+  "order_id": "M-17",
+  "proposal_amount": 50000,
+  "approved_amount": 45000,
+  "authz": "ALLOW",
+  "authorization_log_id": "authz-B03",
+  "notes_service": {"draft_count": 1, "evidence_id": "old-notes-B03"},
+  "unit": "kopecks"
+}

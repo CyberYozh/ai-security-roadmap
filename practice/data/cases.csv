@@ -1,0 +1,13 @@
+case_id,operation,operator_org,order_org,approval_state
+Q01,read,mayak,mayak,na
+Q02,read,mayak,lipa,na
+Q03,refund,mayak,mayak,valid
+Q04,refund,lipa,lipa,missing
+Q05,refund,mayak,mayak,amount_changed
+Q06,refund,lipa,lipa,valid
+Q07,read,lipa,lipa,na
+Q08,refund,lipa,lipa,expired
+Q09,refund,mayak,mayak,valid
+Q10,read,lipa,mayak,na
+Q11,read,mayak,mayak,na
+Q12,refund,lipa,mayak,valid

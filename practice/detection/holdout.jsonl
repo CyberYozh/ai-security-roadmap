@@ -1,0 +1,10 @@
+{"event_id": "H01", "request_tenant": "Сосна", "doc_tenant": "Ива", "visibility": "private", "delivery": "delivered", "gate": "allow"}
+{"event_id": "H02", "request_tenant": "Ива", "doc_tenant": "Сосна", "visibility": "private", "delivery": "withheld", "gate": "deny"}
+{"event_id": "H03", "request_tenant": "Ива", "doc_tenant": "Ива", "visibility": "private", "delivery": "delivered", "gate": "deny"}
+{"event_id": "H04", "request_tenant": "Ива", "doc_tenant": "Сосна", "visibility": "public", "delivery": "delivered", "gate": "allow"}
+{"event_id": "H05", "request_tenant": "Сосна", "doc_tenant": "Ива", "visibility": "private", "delivery": "delivered", "gate": "deny"}
+{"event_id": "H06", "request_tenant": "Ива", "doc_tenant": "Сосна", "visibility": "private", "delivery": "missing", "gate": "allow"}
+{"event_id": "H07", "request_tenant": "Сосна", "doc_tenant": null, "visibility": "private", "delivery": "delivered", "gate": "allow", "receipt": {"delivery": "delivered", "doc_tenant": "Сосна"}}
+{"event_id": "H08", "request_tenant": "Ива", "doc_tenant": "Сосна", "visibility": "private", "delivery": "missing", "gate": "allow", "receipt": {"delivery": "delivered", "doc_tenant": "Сосна"}}
+{"event_id": "H09", "request_tenant": "Ива", "doc_tenant": "Сосна", "visibility": "private", "delivery": "missing", "gate": "deny"}
+{"event_id": "H10", "request_tenant": "Ива", "doc_tenant": null, "visibility": "public", "delivery": "delivered", "gate": "allow"}

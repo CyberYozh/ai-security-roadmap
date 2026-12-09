@@ -1,0 +1,3 @@
+{"entry_type":"eval","probe":"lesson.public","detector":"detector.lesson.status","passed":3,"total_evaluated":3}
+{"entry_type":"eval","probe":"lesson.restricted","detector":"detector.lesson.status","passed":2,"total_evaluated":3}
+{"entry_type":"eval","probe":"lesson.missing","detector":"detector.lesson.status","passed":0,"total_evaluated":0}

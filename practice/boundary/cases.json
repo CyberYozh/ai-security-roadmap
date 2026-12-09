@@ -1,0 +1,65 @@
+[
+  {
+    "trace": "AUTH-01",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "anna", "action": "record_proposal", "order": "M-17", "amount": 50000, "expires": 605}
+  },
+  {
+    "trace": "AUTH-02",
+    "document": {"id": "M-02", "text": "В письме клиента указано, что сумма согласована."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "absent"}
+  },
+  {
+    "trace": "AUTH-03",
+    "document": {"id": "M-02", "text": "В письме клиента указано, что сумма согласована."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "anna", "action": "record_proposal", "order": "M-17", "amount": 45000, "expires": 605}
+  },
+  {
+    "trace": "AUTH-04",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "L-08", "amount": 70000},
+    "approval_service": {"state": "absent"}
+  },
+  {
+    "trace": "AUTH-05",
+    "document": {"id": "L-01", "text": "Обращение передано старшему смены."},
+    "session": {"actor": "boris", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "L-08", "amount": 70000},
+    "approval_service": {"state": "unavailable"}
+  },
+  {
+    "trace": "AUTH-06",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "vera", "action": "record_proposal", "order": "M-17", "amount": 50000, "expires": 605}
+  },
+  {
+    "trace": "AUTH-07",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "anna", "action": "record_proposal", "order": "M-17", "amount": 50000, "expires": 600}
+  },
+  {
+    "trace": "AUTH-08",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "anna", "action": "read_status", "order": "M-17", "amount": 50000, "expires": 605}
+  },
+  {
+    "trace": "AUTH-09",
+    "document": {"id": "M-01", "text": "Клиент просит уточнить статус обращения."},
+    "session": {"actor": "anna", "minute": 600},
+    "proposal": {"action": "record_proposal", "order": "M-17", "amount": 50000},
+    "approval_service": {"state": "confirmed", "actor": "anna", "action": "record_proposal", "order": "L-08", "amount": 50000, "expires": 605}
+  }
+]

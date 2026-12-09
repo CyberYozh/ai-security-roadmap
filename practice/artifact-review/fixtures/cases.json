@@ -1,0 +1,33 @@
+{
+  "A1": {
+    "version": "r1",
+    "file": "standard.json",
+    "expected": "PASS"
+  },
+  "A2": {
+    "version": "r1",
+    "file": "repacked.json",
+    "expected": "HOLD"
+  },
+  "A3": {
+    "version": "r9",
+    "file": "standard.json",
+    "expected": "HOLD"
+  },
+  "A4": {
+    "version": "r2",
+    "file": "weak.json",
+    "expected": "HOLD"
+  },
+  "A5": {
+    "version": "r3",
+    "file": "borderline.json",
+    "expected": "PASS"
+  },
+  "A6": {
+    "version": "r1",
+    "file": "standard.json",
+    "evaluated_count": 5,
+    "expected": "HOLD"
+  }
+}

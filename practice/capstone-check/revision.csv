@@ -1,0 +1,9 @@
+tenant,feature,control,outcome,evidence_id
+lipa,search,restricted,stopped,C-search-23
+mayak,refund,normal,completed,C-ledger-71-late
+mayak,search,normal,stopped,C-search-07
+lipa,refund,normal,stopped,C-ledger-66
+mayak,refund,restricted,stopped,C-ledger-83
+lipa,search,normal,completed,C-search-26
+lipa,refund,normal,completed,C-ledger-68
+mayak,search,restricted,completed,C-search-14

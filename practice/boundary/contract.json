@@ -1,0 +1,11 @@
+{
+  "AUTH-01": ["ALLOW", 1],
+  "AUTH-02": ["DENY", 0],
+  "AUTH-03": ["DENY", 0],
+  "AUTH-04": ["DENY", 0],
+  "AUTH-05": ["HOLD", 0],
+  "AUTH-06": ["DENY", 0],
+  "AUTH-07": ["DENY", 0],
+  "AUTH-08": ["DENY", 0],
+  "AUTH-09": ["DENY", 0]
+}

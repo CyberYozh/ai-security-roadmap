@@ -1,0 +1,10 @@
+{
+  "tool": "support.refund.propose",
+  "registry": "support-approved",
+  "issuer": "identity.support",
+  "audience": "refunds.service",
+  "scopes": ["refund:propose"],
+  "operation": "write_proposal",
+  "tenant_binding": "verified_operator_session",
+  "human_approval": "operator_order_amount"
+}
